@@ -5,6 +5,6 @@ int a,b;
 cout<<"enter the nou"endl;
 cin>>a>>b;
 int sum = a+b;
-cout<<sum<<endl;
+cout<<sum<<endl; //sachin omre cse brach
 
 # Surendra-omre-
